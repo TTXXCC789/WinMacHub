@@ -1,0 +1,4 @@
+{
+  "win_device_id": "YOUR-SYNCTHING-WINDOWS-DEVICE-ID",
+  "mcp_auth_key": "YOUR-WINREMOTE-MCP-BEARER-KEY"
+}
